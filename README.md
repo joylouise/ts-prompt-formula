@@ -56,7 +56,7 @@ It is built to the judge's five criteria, in order:
 
 ```sh
 node main.ts
-# Wrote 963 characters to /output/entry.txt
+# Wrote 987 characters to /output/entry.txt
 # Gate check passed: 1–1000 characters, non-blank.
 ```
 
