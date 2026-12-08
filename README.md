@@ -27,7 +27,14 @@ agent:
 - **Short form** — role + rules 1–4 + gates only, for quick pastes.
 
 Fill in the `[BRACKETED]` placeholders for any project; nothing in the
-formula is tied to one app.
+formula is tied to one app. Example:
+
+```text
+[APP] = "Task tracker" · [ONE-LINE PURPOSE] = "a personal to-do list with
+due-date reminders" · [STACK] = "React + Vite + Node" · [FEATURES] = "add,
+complete, and filter tasks; persist to localStorage" · [OUTPUT] = "a Vite app
+with src/, tests/, and a README"
+```
 
 ## Run
 

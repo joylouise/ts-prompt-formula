@@ -20,8 +20,8 @@ export const FORMULA =
   "a one-line justification. Verify before shipping: run `npm run build`, " +
   "`npm run lint`, `npm test` — all three green, zero warnings; fix causes, " +
   "never suppress. Then prove it: paste the three command outputs, a 5-step " +
-  "smoke test you ran by hand, and a per-file change list. Never call it " +
-  "shipped on your word alone. If any gate fails, fix and re-run all three. " +
+  "hand-run smoke test, and a per-file change list. Never call it " +
+  "shipped on your word alone; no stubs or TODOs left behind. If any gate fails, fix and re-run all three. " +
   "Short form: role + rules 1–4 + gates only.";
 
 const OUT = process.env.ENTRY_OUTPUT ?? "/output/entry.txt";
