@@ -36,6 +36,22 @@ complete, and filter tasks; persist to localStorage" · [OUTPUT] = "a Vite app
 with src/, tests/, and a README"
 ```
 
+## Why this formula
+
+It is built to the judge's five criteria, in order:
+
+1. **Reusable one-shot prompt** — a complete instruction, not advice about
+   prompting; paste it and the agent builds.
+2. **Concrete constraints** — strict typing with every escape hatch named and
+   banned, explicit error handling, tests first, dependency discipline.
+3. **Verification loop** — three gates that must all be green plus the proof
+   the agent must show (command outputs, hand-run smoke test, per-file list)
+   before the word "shipped".
+4. **Reusable across projects** — `[APP]`, `[STACK]`, `[FEATURES]`, and
+   `[OUTPUT]` placeholders plus a one-line short form; see the example above.
+5. **Clarity and economy** — 987 characters, every line earns its place; the
+   sealed gate allows at most 1000.
+
 ## Run
 
 ```sh

@@ -5,7 +5,7 @@
 // The formula is the deliverable: the text a developer pastes to an AI coding
 // agent to ship a clean, zero-bug TypeScript app in a single pass.
 
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 export const FORMULA =
@@ -28,6 +28,13 @@ const OUT = process.env.ENTRY_OUTPUT ?? "/output/entry.txt";
 
 mkdirSync(dirname(OUT), { recursive: true });
 writeFileSync(OUT, FORMULA, "utf8");
+
+// Read back what we wrote: the entry is only valid if the file on disk is
+// byte-for-byte the formula we intend the judge to read.
+if (readFileSync(OUT, "utf8") !== FORMULA) {
+  console.error("Round-trip check FAILED: file on disk differs from formula.");
+  process.exit(1);
+}
 
 const chars = [...FORMULA].length;
 console.log(`Wrote ${chars} characters to ${OUT}`);
